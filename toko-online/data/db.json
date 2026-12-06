@@ -1,0 +1,236 @@
+{
+  "seq": 3,
+  "products": [
+    {
+      "id": "P001",
+      "nama": "Boxy Long Sleeve Tee Hitam",
+      "grup": "hitam",
+      "warnaNama": "Hitam",
+      "ukuran": "M",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 28,
+      "foto": "/foto/hitam.jpg",
+      "ikon": "👕",
+      "warna": "#111111",
+      "deskripsi": ""
+    },
+    {
+      "id": "P002",
+      "nama": "Boxy Long Sleeve Tee Hitam",
+      "grup": "hitam",
+      "warnaNama": "Hitam",
+      "ukuran": "L",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 25,
+      "foto": "/foto/hitam.jpg",
+      "ikon": "👕",
+      "warna": "#111111",
+      "deskripsi": ""
+    },
+    {
+      "id": "P003",
+      "nama": "Boxy Long Sleeve Tee Putih",
+      "grup": "putih",
+      "warnaNama": "Putih",
+      "ukuran": "M",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 30,
+      "foto": "/foto/putih.jpg",
+      "ikon": "👕",
+      "warna": "#f2f2f2",
+      "deskripsi": ""
+    },
+    {
+      "id": "P004",
+      "nama": "Boxy Long Sleeve Tee Putih",
+      "grup": "putih",
+      "warnaNama": "Putih",
+      "ukuran": "L",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 24,
+      "foto": "/foto/putih.jpg",
+      "ikon": "👕",
+      "warna": "#f2f2f2",
+      "deskripsi": ""
+    },
+    {
+      "id": "P005",
+      "nama": "Boxy Long Sleeve Tee Abu Charcoal",
+      "grup": "abu",
+      "warnaNama": "Abu Charcoal",
+      "ukuran": "M",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 29,
+      "foto": "/foto/abu.jpg",
+      "ikon": "👕",
+      "warna": "#4a4a4a",
+      "deskripsi": ""
+    },
+    {
+      "id": "P006",
+      "nama": "Boxy Long Sleeve Tee Abu Charcoal",
+      "grup": "abu",
+      "warnaNama": "Abu Charcoal",
+      "ukuran": "L",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 25,
+      "foto": "/foto/abu.jpg",
+      "ikon": "👕",
+      "warna": "#4a4a4a",
+      "deskripsi": ""
+    },
+    {
+      "id": "P007",
+      "nama": "Boxy Long Sleeve Tee Krem",
+      "grup": "krem",
+      "warnaNama": "Krem",
+      "ukuran": "M",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 30,
+      "foto": "/foto/krem.jpg",
+      "ikon": "👕",
+      "warna": "#e9e0d0",
+      "deskripsi": ""
+    },
+    {
+      "id": "P008",
+      "nama": "Boxy Long Sleeve Tee Krem",
+      "grup": "krem",
+      "warnaNama": "Krem",
+      "ukuran": "L",
+      "kategori": "Kaos Lengan Panjang",
+      "hpp": 58000,
+      "harga": 99000,
+      "stok": 25,
+      "foto": "/foto/krem.jpg",
+      "ikon": "👕",
+      "warna": "#e9e0d0",
+      "deskripsi": ""
+    }
+  ],
+  "coupons": [
+    {
+      "kode": "HEMAT10",
+      "tipe": "persen",
+      "nilai": 10,
+      "min": 50000,
+      "aktif": true,
+      "ket": "Diskon 10% untuk belanja min. Rp50.000"
+    },
+    {
+      "kode": "ONGKIR5",
+      "tipe": "nominal",
+      "nilai": 5000,
+      "min": 0,
+      "aktif": true,
+      "ket": "Potongan Rp5.000 untuk semua pesanan"
+    },
+    {
+      "kode": "LEBARAN",
+      "tipe": "persen",
+      "nilai": 20,
+      "min": 100000,
+      "aktif": false,
+      "ket": "Promo musiman (tidak aktif)"
+    }
+  ],
+  "orders": [
+    {
+      "no": "TO-20261206-001",
+      "tanggal": "2026-12-06T13:02:25.689Z",
+      "nama": "riani",
+      "wa": "0887437573753",
+      "alamat": "jl wa rahman batu putu",
+      "catatan": "",
+      "metode": "Transfer",
+      "kurir": "JNE Reguler",
+      "items": [
+        {
+          "id": "P001",
+          "nama": "Boxy Long Sleeve Tee Hitam (M)",
+          "harga": 99000,
+          "hpp": 58000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 99000,
+      "diskon": 0,
+      "kupon": "",
+      "ongkir": 15000,
+      "total": 114000,
+      "status": "Baru"
+    },
+    {
+      "no": "TO-20261206-002",
+      "tanggal": "2026-12-06T13:38:05.958Z",
+      "nama": "AZZAHRA",
+      "wa": "0887437573753",
+      "alamat": "JL WA RAHMAN",
+      "catatan": "",
+      "metode": "QRIS",
+      "kurir": "Kurir Toko (Bandung)",
+      "items": [
+        {
+          "id": "P005",
+          "nama": "Boxy Long Sleeve Tee Abu Charcoal (M)",
+          "harga": 99000,
+          "hpp": 58000,
+          "qty": 1
+        },
+        {
+          "id": "P004",
+          "nama": "Boxy Long Sleeve Tee Putih (L)",
+          "harga": 99000,
+          "hpp": 58000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 198000,
+      "diskon": 0,
+      "kupon": "",
+      "ongkir": 8000,
+      "total": 206000,
+      "status": "Baru"
+    },
+    {
+      "no": "TO-20261206-003",
+      "tanggal": "2026-12-06T13:39:28.600Z",
+      "nama": "Aprijul",
+      "wa": "0887437573753",
+      "alamat": "jl wa rahman",
+      "catatan": "",
+      "metode": "COD",
+      "kurir": "JNE Reguler",
+      "items": [
+        {
+          "id": "P001",
+          "nama": "Boxy Long Sleeve Tee Hitam (M)",
+          "harga": 99000,
+          "hpp": 58000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 99000,
+      "diskon": 0,
+      "kupon": "",
+      "ongkir": 15000,
+      "total": 114000,
+      "status": "Baru"
+    }
+  ],
+  "feedback": []
+}
